@@ -1,0 +1,11 @@
+{
+  "name": "marketpilot",
+  "version": "3.5.0",
+  "private": true,
+  "description": "MarketPilot 3.5 — единое приложение с отдельными SEO-страницами и GitHub Pages",
+  "scripts": {
+    "start": "python -m http.server 4173 --bind 0.0.0.0",
+    "test": "node --test"
+  },
+  "type": "module"
+}
